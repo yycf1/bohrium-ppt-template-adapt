@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+localtest/runs/
+localtest/inputs/
+localtest/cases/
